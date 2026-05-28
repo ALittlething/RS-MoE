@@ -1,4 +1,7 @@
 # RS-MoE
+
+> **Notice:** This repository currently provides a brief overview of RS-MoE. The complete code, implementation details, experimental scripts, and documentation will be released within the next few weeks. Please stay tuned.
+
 Mixture-of-Experts (MoE) based Large Language Models (LLMs), despite their computational efficiency, face significant storage and memory challenges, which hinder their deployment on edge devices. 
 However, existing methods primarily focus on compressing at the granularity of experts, resulting in the loss of specialized knowledge. 
 To address these challenges, we propose a new framework termed RS-MoE, which reduces the storage and memory footprint while preserving precision by collaboratively splitting the weights of each expert into (i) a sparse set of high-importance dimensions kept in full precision to retain expert-specific knowledge and (ii) a low-rank factorization for the remaining dimensions to remove redundancy.
